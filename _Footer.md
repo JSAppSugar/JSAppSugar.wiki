@@ -1,1 +1,1 @@
-[作者博客](https://my.oschina.net/u/4018755/)
+[关注作者博客了解更多混合编程实践](https://my.oschina.net/u/4018755/)
